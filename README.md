@@ -67,8 +67,8 @@ You need [Flutter](https://docs.flutter.dev/get-started/install) with Dart 3.13.
 or newer. Android 9 and up; for iOS, choose your own team in Xcode.
 
 ```bash
-git clone https://github.com/teamsazen/urdu-audio-quran.git
-cd urdu-audio-quran
+git clone https://github.com/teamsazen/urduaudioquran.git
+cd urduaudioquran
 flutter pub get
 flutter test
 flutter run

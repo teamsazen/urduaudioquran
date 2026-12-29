@@ -19,7 +19,7 @@ Please do **not** send:
 - New libraries or SDKs, ads or trackers
 - Changes to the name, logo, icon or branding (see [BRANDING.md](BRANDING.md))
 
-Not sure? [Open an issue](https://github.com/teamsazen/urdu-audio-quran/issues) first.
+Not sure? [Open an issue](https://github.com/teamsazen/urduaudioquran/issues) first.
 
 ## Rules for a pull request
 
